@@ -7,7 +7,7 @@
     "contact": "Contacto"
   },
   "hero": {
-    "greeting": "// Hola, soy",
+    "greeting": "Hola, soy",
     "name": "Enrique Such Andreu",
     "roles": [
       "IA aplicada",
@@ -26,9 +26,10 @@
     "bio": "Soy Enrique Such Andreu, graduado en Tecnología Digital y Multimedia por la UPV, con parte del Máster en Inteligencia Artificial de la Universidad de Bolonia cursada como Erasmus+. Trabajo en el equipo de Product & Tech de Rankia, donde desarrollo aplicaciones web y herramientas de IA generativa. Vengo de un grado que mezcla lo técnico y lo creativo: programación, visión artificial, 3D y realidad virtual.",
     "education_label": "Formación",
     "education": [
-      { "title": "Grado en Tecnología Digital y Multimedia", "org": "Universitat Politècnica de València — TFG con Matrícula de Honor" },
-      { "title": "Máster en Inteligencia Artificial", "org": "Università di Bologna — Erasmus+" }
+      { "title": "Grado en Tecnología Digital y Multimedia", "org": "Universitat Politècnica de València, TFG con Matrícula de Honor" },
+      { "title": "Máster en Inteligencia Artificial", "org": "Università di Bologna (Erasmus+)" }
     ],
+    "photo_caption": "Graduado por la UPV",
     "languages_label": "Idiomas",
     "languages": [
       { "name": "Español", "level": "Nativo" },
@@ -39,10 +40,11 @@
   },
   "projects": {
     "title": "Proyectos destacados",
+    "filter_all": "Todos",
     "items": [
       {
         "id": 18,
-        "name": "Contenido multimodal con IA generativa — TFG",
+        "name": "Contenido multimodal con IA generativa (TFG)",
         "description": "Trabajo Fin de Grado, calificado con Matrícula de Honor. Herramientas que generan imagen, gráficos, audio, vídeo y transcripciones a partir de un artículo, con modelos open source autoalojados en GPU serverless.",
         "tags": ["IA generativa", "Python", "FLUX", "Whisper"],
         "image": "/img/projects/proj-18.svg",
@@ -68,7 +70,7 @@
       },
       {
         "id": 5,
-        "name": "EcoClothes — E-commerce",
+        "name": "EcoClothes, tienda online",
         "description": "Diseño y despliegue de plataforma e-commerce funcional desde cero",
         "tags": ["HTML5", "CSS", "JavaScript", "Git"],
         "github": "",
@@ -95,7 +97,7 @@
       },
       {
         "id": 8,
-        "name": "Diseño y animación 3D — Cowboys",
+        "name": "Diseño y animación 3D: Cowboys",
         "description": "Diseño de personajes cyborg-cowboy de principio a fin: identidad visual (Design Book), modelado, texturizado, rigging y animación 3D de personajes y escenas.",
         "tags": ["Blender", "GIMP", "Illustrator"],
         "github": "",
@@ -131,7 +133,7 @@
       },
       {
         "id": 12,
-        "name": "App Android — Monitor de depósito",
+        "name": "App Android: monitor de depósito",
         "description": "Aplicación Android nativa que monitoriza en tiempo real el estado de un depósito de agua, comunicándose por UDP con un servidor Java. Incluye controles de entrada/salida y visualización de caudales.",
         "tags": ["Java", "Android", "UDP"],
         "github": "",
@@ -149,7 +151,7 @@
       },
       {
         "id": 17,
-        "name": "Gestión de proyectos — DRÖNER",
+        "name": "Gestión de proyectos: DRÖNER",
         "description": "Dirección y planificación de una startup de reparto con drones: EDT, diagrama de Gantt, asignación de recursos, presupuestos y análisis de riesgos en MS Project.",
         "tags": ["MS Project", "Gantt", "Gestión"],
         "github": "",
@@ -185,7 +187,7 @@
       {
         "org": "Rankia",
         "role": "Trainee de Product & Tech",
-        "period": "mar. 2026 – actualidad",
+        "period": "mar. 2026 - actualidad",
         "type": "Presencial",
         "description": "Desarrollo la mayor parte de la aplicación web interna de gestión de eventos (React, TypeScript, FastAPI, Google Cloud), con arquitectura hexagonal, tests automáticos y Google SSO. He construido el backend editorial de un nuevo producto de fondos de inversión (WordPress/PHP, Next.js) y servicios de backend para los eventos (Python, Firebase, Airtable), con sincronización de datos y traducción automática con LLM. También añado funcionalidades a una plataforma de seguimiento de carteras (FastAPI, React), corrijo incidencias en el portal principal (Ruby on Rails) y documento el producto con PRDs, historias de usuario y casos de prueba."
       }

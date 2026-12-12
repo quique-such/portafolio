@@ -1,5 +1,5 @@
 ---
-// Hero section — dot grid, asymmetric layout, typewriter, profile photo
+// Hero section: dot grid, asymmetric layout, typewriter, profile photo
 import esData from '../i18n/es.json';
 const { bio, roles } = esData.hero;
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
@@ -19,7 +19,7 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 
       <!-- Left -->
       <div>
-        <p class="reveal font-mono text-accent uppercase" style="font-size:12px;letter-spacing:0.25em;margin-bottom:20px;" data-i18n="hero.greeting">// Hola, soy</p>
+        <p class="reveal font-mono text-accent uppercase" style="font-size:12px;letter-spacing:0.25em;margin-bottom:20px;" data-i18n="hero.greeting">Hola, soy</p>
 
         <h1 class="reveal reveal-delay-1 text-text font-black" style="font-size:clamp(52px,7vw,96px);letter-spacing:-0.03em;line-height:0.95;margin-bottom:24px;">
           Enrique<br />
@@ -28,7 +28,7 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
         </h1>
 
         <div class="reveal reveal-delay-2 flex items-center gap-2" style="margin-bottom:20px;height:24px;">
-          <span class="font-mono text-muted" style="font-size:14px;">→</span>
+          
           <span id="typewriter" class="tw-cursor-wrap font-mono text-accent" style="font-size:clamp(14px,1.5vw,17px);" data-roles={JSON.stringify(roles)}></span>
           <span class="tw-cursor font-mono text-accent" style="font-size:17px;" aria-hidden="true">|</span>
         </div>
@@ -47,7 +47,7 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
         </div>
       </div>
 
-      <!-- Right — profile photo -->
+      <!-- Right: profile photo -->
       <div class="reveal reveal-delay-2 desktop-only flex-shrink-0">
         <div class="profile-ring">
           <div style="width:200px;height:200px;border-radius:50%;overflow:hidden;background:#161616;border:1px solid #242424;display:flex;align-items:center;justify-content:center;position:relative;">
