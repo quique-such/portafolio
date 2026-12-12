@@ -41,19 +41,37 @@
   "projects": {
     "title": "Featured projects",
     "filter_all": "All",
+    "more_label": "More details",
+    "why_label": "Why I built it",
+    "learned_label": "What I learned",
     "items": [
       {
         "id": 18,
         "name": "Multimodal content with generative AI (Bachelor's thesis)",
         "description": "Bachelor's thesis, awarded with Honours. Tools that generate images, charts, audio, video and transcriptions from an article, using self-hosted open-source models on serverless GPUs.",
+        "metric": "99.8% cheaper than commercial APIs",
+        "why": "It started during my internship at Rankia. I wanted to know whether open source models could turn an article into images, audio and video, without the content leaving the company and with the editor deciding what gets published.",
+        "learned": ["Deploying open source models (FLUX.2, Faster-Whisper, Kokoro) on serverless GPUs with RunPod.", "Designing asynchronous transcription to handle long podcast episodes.", "Adding new tools to an AI platform already in production."],
         "tags": ["Generative AI", "Python", "FLUX", "Whisper"],
         "image": "/img/projects/proj-18.svg",
         "link": ""
       },
       {
+        "id": 19,
+        "name": "Custom screen for Google Nest Hub",
+        "description": "Turns the Nest Hub into my own screen, cast from a Mac: time, weather, iPhone calendar, rain alerts, next alarm and a background that follows the colour of the sky.",
+        "why": "I wanted the Nest Hub to show what I actually check when I wake up, and Google does not let you customise its screen.",
+        "learned": ["Casting a web page to the Nest Hub and putting it back automatically when it goes idle.", "Reading the macOS calendar from Swift and getting through its privacy permissions.", "Keeping everything running in the background with launchd services."],
+        "tags": ["JavaScript", "Swift", "Shell", "Python"],
+        "image": "/img/projects/proj-19.jpg",
+        "link": "https://quique-such.github.io/nest-hub/"
+      },
+      {
         "id": 1,
         "name": "Traffic sign detection",
         "description": "Real-time computer vision for traffic sign classification in simulated autonomous driving",
+        "metric": "0.894 mAP@0.5 on validation",
+        "learned": ["Training and validating a YOLOv8 detector on a Kaggle dataset.", "Taking detection from images to video and webcam with OpenCV."],
         "tags": ["Python", "YOLOv8", "OpenCV"],
         "github": "",
         "image": "/img/projects/proj-1.jpg",
@@ -126,6 +144,7 @@
         "id": 11,
         "name": "Machine Learning from scratch",
         "description": "From-scratch implementation of ML fundamentals: gradient descent, SGD, logistic regression with the Adam optimizer, and PCA + clustering on MNIST. With metrics, decision boundaries and visualizations.",
+        "learned": ["Understanding what an optimizer like Adam does inside by coding it by hand.", "Compressing images with SVD and grouping MNIST with PCA and clustering."],
         "tags": ["Python", "scikit-learn", "Machine Learning"],
         "github": "",
         "image": "/img/projects/proj-11.jpg",
