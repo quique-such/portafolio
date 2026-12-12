@@ -8,7 +8,6 @@ const categories = esData.skills.categories;
 
     <!-- Section title -->
     <div class="reveal" style="margin-bottom:56px;">
-      <p class="font-mono text-accent uppercase" style="font-size:11px;letter-spacing:0.2em;margin-bottom:10px;">// 03</p>
       <h2 class="text-text font-extrabold" style="font-size:clamp(28px,3.5vw,40px);letter-spacing:-0.02em;line-height:1.1;" data-i18n="skills.title">Habilidades y herramientas</h2>
       <div class="section-bar"></div>
     </div>
@@ -16,7 +15,7 @@ const categories = esData.skills.categories;
     <div id="skills-grid">
       {categories.map((cat, i) => (
         <div class={`reveal reveal-delay-${i + 1}`}>
-          <p class="font-mono text-accent uppercase" style="font-size:10px;letter-spacing:0.2em;margin-bottom:20px;">// <span data-i18n={`skills.categories.${i}.label`}>{cat.label}</span></p>
+          <p class="font-mono text-accent uppercase" style="font-size:10px;letter-spacing:0.2em;margin-bottom:20px;"><span data-i18n={`skills.categories.${i}.label`}>{cat.label}</span></p>
           <div style="display:flex;flex-wrap:wrap;gap:8px;">
             {cat.items.map(item => (
               <span class="skill-pill">{item}</span>
