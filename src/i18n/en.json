@@ -187,7 +187,7 @@
         "role": "Product & Tech Trainee",
         "period": "Mar. 2026 – present",
         "type": "On-site",
-        "description": "I build internal web applications (React, TypeScript, FastAPI, Google Cloud), backend services and generative AI tools for the business. I also document the product with PRDs, user stories and test cases."
+        "description": "I build most of the internal event management web app (React, TypeScript, FastAPI, Google Cloud), with hexagonal architecture, automated tests and Google SSO. I built the editorial backend for a new investment funds product (WordPress/PHP, Next.js) and backend services for the events (Python, Firebase, Airtable), with data sync and LLM-powered automatic translation. I also add features to a portfolio tracking platform (FastAPI, React), fix issues in the main portal (Ruby on Rails) and document the product with PRDs, user stories and test cases."
       }
     ]
   },
