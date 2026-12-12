@@ -33,7 +33,7 @@
     "languages_label": "Idiomas",
     "languages": [
       { "name": "Español", "level": "Nativo" },
-      { "name": "Valenciano", "level": "Nativo · C1" },
+      { "name": "Valenciano", "level": "Nativo (C1)" },
       { "name": "Inglés", "level": "B2" },
       { "name": "Italiano", "level": "Básico" }
     ]
