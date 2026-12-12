@@ -187,7 +187,7 @@
         "role": "Trainee de Product & Tech",
         "period": "mar. 2026 – actualidad",
         "type": "Presencial",
-        "description": "Desarrollo aplicaciones web internas (React, TypeScript, FastAPI, Google Cloud), servicios de backend y herramientas de IA generativa para el negocio. También documento el producto con PRDs, historias de usuario y casos de prueba."
+        "description": "Desarrollo la mayor parte de la aplicación web interna de gestión de eventos (React, TypeScript, FastAPI, Google Cloud), con arquitectura hexagonal, tests automáticos y Google SSO. He construido el backend editorial de un nuevo producto de fondos de inversión (WordPress/PHP, Next.js) y servicios de backend para los eventos (Python, Firebase, Airtable), con sincronización de datos y traducción automática con LLM. También añado funcionalidades a una plataforma de seguimiento de carteras (FastAPI, React), corrijo incidencias en el portal principal (Ruby on Rails) y documento el producto con PRDs, historias de usuario y casos de prueba."
       }
     ]
   },
