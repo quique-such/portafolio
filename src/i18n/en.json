@@ -7,7 +7,7 @@
     "contact": "Contact"
   },
   "hero": {
-    "greeting": "// Hello, I'm",
+    "greeting": "Hello, I'm",
     "name": "Enrique Such Andreu",
     "roles": [
       "Applied AI",
@@ -26,23 +26,25 @@
     "bio": "I'm Enrique Such Andreu, a Digital Technology and Multimedia graduate from UPV, with part of the Master's in Artificial Intelligence at the University of Bologna taken as an Erasmus+ student. I work in Rankia's Product & Tech team, building web applications and generative AI tools. My degree mixes the technical and the creative: programming, computer vision, 3D and virtual reality.",
     "education_label": "Education",
     "education": [
-      { "title": "Degree in Digital Technology and Multimedia", "org": "Universitat Politècnica de València — Thesis awarded with Honours" },
-      { "title": "Master's in Artificial Intelligence", "org": "Università di Bologna — Erasmus+" }
+      { "title": "Degree in Digital Technology and Multimedia", "org": "Universitat Politècnica de València, thesis awarded with Honours" },
+      { "title": "Master's in Artificial Intelligence", "org": "Università di Bologna (Erasmus+)" }
     ],
+    "photo_caption": "UPV graduate",
     "languages_label": "Languages",
     "languages": [
       { "name": "Spanish", "level": "Native" },
-      { "name": "Valencian", "level": "Native · C1" },
+      { "name": "Valencian", "level": "Native (C1)" },
       { "name": "English", "level": "B2" },
       { "name": "Italian", "level": "Basic" }
     ]
   },
   "projects": {
     "title": "Featured projects",
+    "filter_all": "All",
     "items": [
       {
         "id": 18,
-        "name": "Multimodal content with generative AI — Bachelor's thesis",
+        "name": "Multimodal content with generative AI (Bachelor's thesis)",
         "description": "Bachelor's thesis, awarded with Honours. Tools that generate images, charts, audio, video and transcriptions from an article, using self-hosted open-source models on serverless GPUs.",
         "tags": ["Generative AI", "Python", "FLUX", "Whisper"],
         "image": "/img/projects/proj-18.svg",
@@ -68,7 +70,7 @@
       },
       {
         "id": 5,
-        "name": "EcoClothes — E-commerce",
+        "name": "EcoClothes, online store",
         "description": "Design and deployment of a functional e-commerce platform from scratch",
         "tags": ["HTML5", "CSS", "JavaScript", "Git"],
         "github": "",
@@ -95,7 +97,7 @@
       },
       {
         "id": 8,
-        "name": "3D design & animation — Cowboys",
+        "name": "3D design & animation: Cowboys",
         "description": "Cyborg-cowboy character design end to end: visual identity (Design Book), 3D modelling, texturing, rigging and animation of characters and scenes.",
         "tags": ["Blender", "GIMP", "Illustrator"],
         "github": "",
@@ -131,7 +133,7 @@
       },
       {
         "id": 12,
-        "name": "Android app — Water tank monitor",
+        "name": "Android app: water tank monitor",
         "description": "Native Android app that monitors a water tank in real time, communicating over UDP with a Java server. Includes in/out controls and flow visualization.",
         "tags": ["Java", "Android", "UDP"],
         "github": "",
@@ -149,7 +151,7 @@
       },
       {
         "id": 17,
-        "name": "Project management — DRÖNER",
+        "name": "Project management: DRÖNER",
         "description": "Direction and planning of a drone-delivery startup: WBS, Gantt chart, resource allocation, budgeting and risk analysis in MS Project.",
         "tags": ["MS Project", "Gantt", "Management"],
         "github": "",
@@ -185,7 +187,7 @@
       {
         "org": "Rankia",
         "role": "Product & Tech Trainee",
-        "period": "Mar. 2026 – present",
+        "period": "Mar. 2026 - present",
         "type": "On-site",
         "description": "I build most of the internal event management web app (React, TypeScript, FastAPI, Google Cloud), with hexagonal architecture, automated tests and Google SSO. I built the editorial backend for a new investment funds product (WordPress/PHP, Next.js) and backend services for the events (Python, Firebase, Airtable), with data sync and LLM-powered automatic translation. I also add features to a portfolio tracking platform (FastAPI, React), fix issues in the main portal (Ruby on Rails) and document the product with PRDs, user stories and test cases."
       }

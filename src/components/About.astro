@@ -1,5 +1,5 @@
 ---
-// About section — two-column, large photo right, education + languages left
+// About section: two-column, large photo right, education + languages left
 import esData from '../i18n/es.json';
 const { bio, education, languages } = esData.about;
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
@@ -13,7 +13,6 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
       <div class="reveal">
         <!-- Section title -->
         <div style="margin-bottom:56px;">
-          <p class="font-mono text-accent uppercase" style="font-size:11px;letter-spacing:0.2em;margin-bottom:10px;">// 02</p>
           <h2 class="text-text font-extrabold" style="font-size:clamp(28px,3.5vw,40px);letter-spacing:-0.02em;line-height:1.1;" data-i18n="about.title">Sobre mí</h2>
           <div class="section-bar"></div>
         </div>
@@ -45,7 +44,7 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
         </div>
       </div>
 
-      <!-- Right — large photo 3:4 -->
+      <!-- Right: large photo 3:4 -->
       <div class="reveal reveal-delay-2 flex items-start justify-center">
         <div style="width:100%;max-width:380px;aspect-ratio:3/4;border-radius:16px;overflow:hidden;background:#161616;border:1px solid #242424;position:relative;">
           <img
@@ -61,7 +60,7 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
           <!-- Overlay label -->
           <div style="position:absolute;bottom:16px;left:16px;right:16px;background:rgba(11,11,11,0.85);backdrop-filter:blur(8px);border-radius:8px;padding:10px 14px;border:1px solid #242424;">
             <p class="text-text font-bold" style="font-size:13px;">Enrique Such Andreu</p>
-            <p class="font-mono text-accent" style="font-size:11px;">Digital & AI · UPV × Bologna</p>
+            <p class="font-mono text-accent" style="font-size:11px;" data-i18n="about.photo_caption">{esData.about.photo_caption}</p>
           </div>
         </div>
       </div>
