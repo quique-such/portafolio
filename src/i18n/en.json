@@ -73,7 +73,6 @@
         "metric": "0.894 mAP@0.5 on validation",
         "learned": ["Training and validating a YOLOv8 detector on a Kaggle dataset.", "Taking detection from images to video and webcam with OpenCV."],
         "tags": ["Python", "YOLOv8", "OpenCV"],
-        "github": "",
         "image": "/img/projects/proj-1.jpg",
         "link": "https://github.com/quique-such/deteccion-senales-trafico-yolov8"
       },
@@ -82,7 +81,6 @@
         "name": "Jump height calculator",
         "description": "Application to calculate jump height with user database and comparative rankings",
         "tags": ["Python", "Matplotlib", "Pandas"],
-        "github": "",
         "image": "/img/projects/proj-3.jpg",
         "link": "https://github.com/quique-such/analisis-salto-vertical"
       },
@@ -91,7 +89,6 @@
         "name": "EcoClothes, online store",
         "description": "Design and deployment of a functional e-commerce platform from scratch",
         "tags": ["HTML5", "CSS", "JavaScript", "Git"],
-        "github": "",
         "image": "/img/projects/proj-5.jpg",
         "link": "https://github.com/quique-such/ecoclothes-ecommerce"
       },
@@ -100,7 +97,6 @@
         "name": "Embedded electronics",
         "description": "Circuit design and logic programming for intelligent portable devices",
         "tags": ["Arduino", "C++", "M5Stack"],
-        "github": "",
         "image": "/img/projects/proj-6.jpg",
         "link": "https://github.com/quique-such/brujula-m5stack"
       },
@@ -109,7 +105,6 @@
         "name": "Voice-controlled games",
         "description": "Voice-controlled minigames that respond to pitch, volume and frequency, with an accessible UI",
         "tags": ["Python", "Pygame", "Audio DSP"],
-        "github": "",
         "image": "/img/projects/proj-7.jpg",
         "link": "https://github.com/quique-such/minijuegos-sonoros"
       },
@@ -118,7 +113,6 @@
         "name": "3D design & animation: Cowboys",
         "description": "Cyborg-cowboy character design end to end: visual identity (Design Book), 3D modelling, texturing, rigging and animation of characters and scenes.",
         "tags": ["Blender", "GIMP", "Illustrator"],
-        "github": "",
         "image": "/img/projects/proj-8.jpg",
         "link": "https://github.com/quique-such/diseno-3d-cowboys"
       },
@@ -127,7 +121,6 @@
         "name": "Virtual Reality with Unity",
         "description": "VR prototypes with movement mechanics and 3D asset integration",
         "tags": ["Unity 3D", "C#"],
-        "github": "",
         "image": "/img/projects/proj-9.jpg",
         "link": "https://github.com/quique-such/realidad-virtual-unity"
       },
@@ -136,7 +129,6 @@
         "name": "Bayesian networks for academic prediction",
         "description": "Probabilistic model that predicts exam scores from student habits (study hours, sleep, attendance). Compares expert-built versus data-learned network structures, with probabilistic inference and sensitivity analysis.",
         "tags": ["Python", "pgmpy", "Machine Learning"],
-        "github": "",
         "image": "/img/projects/proj-10.jpg",
         "link": "https://github.com/quique-such/redes-bayesianas-prediccion"
       },
@@ -146,7 +138,6 @@
         "description": "From-scratch implementation of ML fundamentals: gradient descent, SGD, logistic regression with the Adam optimizer, and PCA + clustering on MNIST. With metrics, decision boundaries and visualizations.",
         "learned": ["Understanding what an optimizer like Adam does inside by coding it by hand.", "Compressing images with SVD and grouping MNIST with PCA and clustering."],
         "tags": ["Python", "scikit-learn", "Machine Learning"],
-        "github": "",
         "image": "/img/projects/proj-11.jpg",
         "link": "https://github.com/quique-such/machine-learning-desde-cero"
       },
@@ -155,7 +146,6 @@
         "name": "Android app: water tank monitor",
         "description": "Native Android app that monitors a water tank in real time, communicating over UDP with a Java server. Includes in/out controls and flow visualization.",
         "tags": ["Java", "Android", "UDP"],
-        "github": "",
         "image": "/img/projects/proj-12.jpg",
         "link": "https://github.com/quique-such/monitor-deposito-android"
       },
@@ -164,7 +154,6 @@
         "name": "Encrypted client-server system",
         "description": "Distributed security architecture with RSA digital signatures, AES symmetric encryption and a license server for secure content distribution.",
         "tags": ["Python", "RSA", "AES"],
-        "github": "",
         "image": "/img/projects/proj-13.jpg",
         "link": "https://github.com/quique-such/sistema-cifrado-rsa-aes"
       },
@@ -173,7 +162,6 @@
         "name": "Project management: DRÖNER",
         "description": "Direction and planning of a drone-delivery startup: WBS, Gantt chart, resource allocation, budgeting and risk analysis in MS Project.",
         "tags": ["MS Project", "Gantt", "Management"],
-        "github": "",
         "image": "/img/projects/proj-17.jpg",
         "link": "https://github.com/quique-such/gestion-proyectos-droner"
       }

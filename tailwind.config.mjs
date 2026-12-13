@@ -7,7 +7,6 @@ export default {
         bg:        '#0b0b0b',
         bg2:       '#111111',
         surface:   '#161616',
-        surface2:  '#1c1c1c',
         border:    '#242424',
         border2:   '#2e2e2e',
         accent:    '#20c65a',
