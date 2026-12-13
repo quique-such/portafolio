@@ -41,19 +41,37 @@
   "projects": {
     "title": "Proyectos destacados",
     "filter_all": "Todos",
+    "more_label": "Más detalles",
+    "why_label": "Por qué lo hice",
+    "learned_label": "Qué aprendí",
     "items": [
       {
         "id": 18,
         "name": "Contenido multimodal con IA generativa (TFG)",
         "description": "Trabajo Fin de Grado, calificado con Matrícula de Honor. Herramientas que generan imagen, gráficos, audio, vídeo y transcripciones a partir de un artículo, con modelos open source autoalojados en GPU serverless.",
+        "metric": "99,8 % menos coste que las APIs comerciales",
+        "why": "Nació en mis prácticas en Rankia. Quería saber si se podía sacar imagen, audio y vídeo de un artículo con modelos open source, sin que el contenido saliera de la empresa y con el editor decidiendo qué se publica.",
+        "learned": ["Desplegar modelos open source (FLUX.2, Faster-Whisper, Kokoro) en GPU serverless con RunPod.", "Diseñar una transcripción asíncrona para procesar pódcast largos.", "Añadir herramientas nuevas a una plataforma de IA que ya estaba en producción."],
         "tags": ["IA generativa", "Python", "FLUX", "Whisper"],
         "image": "/img/projects/proj-18.svg",
         "link": ""
       },
       {
+        "id": 19,
+        "name": "Pantalla para Google Nest Hub",
+        "description": "Convierte el Nest Hub en una pantalla propia que se envía desde un Mac: hora, tiempo, calendario del iPhone, aviso de lluvia, próxima alarma y un fondo que sigue el color del cielo.",
+        "why": "Quería que el Nest Hub enseñara lo que de verdad miro al despertar, y Google no deja personalizar su pantalla.",
+        "learned": ["Enviar una web al Nest Hub con Google Cast y volver a ponerla sola cuando deja de usarse.", "Leer el calendario de macOS desde Swift y pasar sus permisos de privacidad.", "Dejarlo todo funcionando en segundo plano con servicios de launchd."],
+        "tags": ["JavaScript", "Swift", "Shell", "Python"],
+        "image": "/img/projects/proj-19.jpg",
+        "link": "https://quique-such.github.io/nest-hub/"
+      },
+      {
         "id": 1,
         "name": "Detección de señales de tráfico",
         "description": "Visión artificial en tiempo real para clasificación de señales en conducción autónoma simulada",
+        "metric": "mAP@0.5 de 0,894 en validación",
+        "learned": ["Entrenar y validar un detector YOLOv8 con un dataset de Kaggle.", "Llevar la detección de la imagen al vídeo y a la webcam con OpenCV."],
         "tags": ["Python", "YOLOv8", "OpenCV"],
         "github": "",
         "image": "/img/projects/proj-1.jpg",
@@ -126,6 +144,7 @@
         "id": 11,
         "name": "Machine Learning desde cero",
         "description": "Implementación, sin librerías de alto nivel, de los fundamentos del ML: descenso de gradiente, SGD, regresión logística con optimizador Adam y PCA + clustering sobre MNIST. Con métricas, fronteras de decisión y visualizaciones.",
+        "learned": ["Entender qué hace por dentro un optimizador como Adam, programándolo a mano.", "Comprimir imágenes con SVD y agrupar MNIST con PCA y clustering."],
         "tags": ["Python", "scikit-learn", "Machine Learning"],
         "github": "",
         "image": "/img/projects/proj-11.jpg",
