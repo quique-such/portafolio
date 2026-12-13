@@ -5,9 +5,9 @@ export interface Props {
   title?: string;
 }
 
-const { title = 'Enrique Such Andreu — Portfolio' } = Astro.props;
+const { title = 'Enrique Such Andreu | Portfolio' } = Astro.props;
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
-const description = 'Portfolio de Enrique Such Andreu — IA aplicada, desarrollo full-stack y producto';
+const description = 'Portfolio de Enrique Such Andreu: IA aplicada, desarrollo full-stack y producto';
 const url = new URL(`${base}/`, Astro.site);
 ---
 

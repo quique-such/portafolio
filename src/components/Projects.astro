@@ -9,14 +9,13 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 
     <!-- Section title -->
     <div class="reveal" style="margin-bottom:56px;">
-      <p class="font-mono text-accent uppercase" style="font-size:11px;letter-spacing:0.2em;margin-bottom:10px;">// 01</p>
       <h2 class="text-text font-extrabold" style="font-size:clamp(28px,3.5vw,40px);letter-spacing:-0.02em;line-height:1.1;" data-i18n="projects.title">Proyectos destacados</h2>
       <div class="section-bar"></div>
     </div>
 
     <!-- Filters -->
     <div class="reveal" id="project-filters" style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:40px;">
-      <button class="filter-btn active" data-filter="All">All</button>
+      <button class="filter-btn active" data-filter="All" data-i18n="projects.filter_all">Todos</button>
       <button class="filter-btn" data-filter="Python">Python</button>
       <button class="filter-btn" data-filter="Machine Learning">Machine Learning</button>
       <button class="filter-btn" data-filter="JavaScript">JavaScript</button>
@@ -43,7 +42,7 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
           )}
           {project.image && (
             <img
-              src={`${base}${project.image}?v=4`}
+              src={`${base}${project.image}?v=5`}
               alt={project.name}
               loading="lazy"
               width="720"
@@ -51,14 +50,11 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
               style="width:calc(100% + 56px);max-width:none;margin:-28px -28px 4px;border-radius:12px 12px 0 0;display:block;aspect-ratio:16/9;object-fit:cover;border-bottom:1px solid #242424;"
             />
           )}
-          <div style="display:flex;justify-content:space-between;align-items:flex-start;">
-            <span class="font-mono" style="font-size:11px;color:#5a5a5a;letter-spacing:0.1em;">/{String(i+1).padStart(2,'0')}</span>
-            {project.link && (
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#3a3a3a" stroke-width="1.5" stroke-linecap="round">
-                <line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/>
-              </svg>
-            )}
-          </div>
+          {project.link && (
+            <svg style="align-self:flex-end;" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#3a3a3a" stroke-width="1.5" stroke-linecap="round">
+              <line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/>
+            </svg>
+          )}
           <h3 class="text-text font-bold" style="font-size:15px;line-height:1.3;" data-i18n={`projects.items.${i}.name`}>{project.name}</h3>
           <p class="text-muted" style="font-size:13px;line-height:1.65;flex:1;" data-i18n={`projects.items.${i}.description`}>{project.description}</p>
           <div style="display:flex;gap:6px;flex-wrap:wrap;">
