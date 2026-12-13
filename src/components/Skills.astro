@@ -15,7 +15,7 @@ const categories = esData.skills.categories;
     <div id="skills-grid">
       {categories.map((cat, i) => (
         <div class={`reveal reveal-delay-${i + 1}`}>
-          <p class="font-mono text-accent uppercase" style="font-size:10px;letter-spacing:0.2em;margin-bottom:20px;"><span data-i18n={`skills.categories.${i}.label`}>{cat.label}</span></p>
+          <p class="font-mono text-accent uppercase" style="font-size:10px;letter-spacing:0.2em;margin-bottom:20px;" data-i18n={`skills.categories.${i}.label`}>{cat.label}</p>
           <div style="display:flex;flex-wrap:wrap;gap:8px;">
             {cat.items.map(item => (
               <span class="skill-pill">{item}</span>
