@@ -55,7 +55,7 @@ Secciones en orden de aparición: `Hero → Projects → About → Skills → Ex
 
 ## Contenido
 
-- Los textos siguen el CV: frases cortas y productos internos de Rankia descritos de forma genérica. Sin cifras de Rankia; las cifras de proyectos propios (TFG, notebooks) sí, sacadas de una fuente real.
+- Los textos siguen el CV: frases cortas y productos internos de Rankia descritos de forma genérica. Sin cifras de negocio de Rankia (tráfico, ingresos, usuarios); sí cifras técnicas de trabajos propios sacadas de una fuente citable (memoria del TFG, salida de un notebook).
 - Nada que huela a plantilla: sin guiones largos, puntos medios, flechas, emojis ni `//` decorativos en los textos visibles.
 - Un proyecto puede llevar `metric` (cifra visible), `why` y `learned` (en el desplegable «Más detalles»), en `es.json` y en `en.json`.
 - `public/Enrique-Such-Andreu-CV.pdf` es el CV que se descarga desde el Hero; se exporta del diseño de Canva.
