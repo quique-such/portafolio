@@ -69,17 +69,17 @@
       {
         "id": 1,
         "name": "Traffic sign detection",
-        "description": "Real-time computer vision for traffic sign classification in simulated autonomous driving",
+        "description": "Traffic sign detection and classification in images and video with a trained YOLOv8",
         "metric": "0.894 mAP@0.5 on validation",
-        "learned": ["Training and validating a YOLOv8 detector on a Kaggle dataset.", "Taking detection from images to video and webcam with OpenCV."],
+        "learned": ["Training and validating a YOLOv8 detector on a Kaggle dataset.", "Taking detection from images to video with OpenCV."],
         "tags": ["Python", "YOLOv8", "OpenCV"],
         "image": "/img/projects/proj-1.jpg",
         "link": "https://github.com/quique-such/deteccion-senales-trafico-yolov8"
       },
       {
         "id": 3,
-        "name": "Jump height calculator",
-        "description": "Application to calculate jump height with user database and comparative rankings",
+        "name": "Vertical jump analysis",
+        "description": "Computes the height, force and power of a vertical jump from a phone's accelerometer",
         "tags": ["Python", "Matplotlib", "Pandas"],
         "image": "/img/projects/proj-3.jpg",
         "link": "https://github.com/quique-such/analisis-salto-vertical"
@@ -87,15 +87,15 @@
       {
         "id": 5,
         "name": "EcoClothes, online store",
-        "description": "Design and deployment of a functional e-commerce platform from scratch",
+        "description": "Sustainable clothing store built from scratch with HTML, CSS and JavaScript, with catalogue, cart and checkout",
         "tags": ["HTML5", "CSS", "JavaScript", "Git"],
         "image": "/img/projects/proj-5.jpg",
         "link": "https://github.com/quique-such/ecoclothes-ecommerce"
       },
       {
         "id": 6,
-        "name": "Embedded electronics",
-        "description": "Circuit design and logic programming for intelligent portable devices",
+        "name": "Digital compass with M5Stack",
+        "description": "Calibration stored in memory, adjustable filtering and a flicker-free rotating dial",
         "tags": ["Arduino", "C++", "M5Stack"],
         "image": "/img/projects/proj-6.jpg",
         "link": "https://github.com/quique-such/brujula-m5stack"
@@ -103,7 +103,7 @@
       {
         "id": 7,
         "name": "Voice-controlled games",
-        "description": "Voice-controlled minigames that respond to pitch, volume and frequency, with an accessible UI",
+        "description": "Voice-controlled minigames that respond to pitch, volume and frequency",
         "tags": ["Python", "Pygame", "Audio DSP"],
         "image": "/img/projects/proj-7.jpg",
         "link": "https://github.com/quique-such/minijuegos-sonoros"
@@ -119,7 +119,7 @@
       {
         "id": 9,
         "name": "Virtual Reality with Unity",
-        "description": "VR prototypes with movement mechanics and 3D asset integration",
+        "description": "VR experience in a medieval dungeon, with animated doors, a keyframed monkey and a motion-captured character",
         "tags": ["Unity 3D", "C#"],
         "image": "/img/projects/proj-9.jpg",
         "link": "https://github.com/quique-such/realidad-virtual-unity"
@@ -144,7 +144,7 @@
       {
         "id": 12,
         "name": "Android app: water tank monitor",
-        "description": "Native Android app that monitors a water tank in real time, communicating over UDP with a Java server. Includes in/out controls and flow visualization.",
+        "description": "Monitors a water tank in real time, polling a telemetry server over UDP every 250 ms. Shows the level, the float and the inlet and outlet valves.",
         "tags": ["Java", "Android", "UDP"],
         "image": "/img/projects/proj-12.jpg",
         "link": "https://github.com/quique-such/monitor-deposito-android"
@@ -152,7 +152,7 @@
       {
         "id": 13,
         "name": "Encrypted client-server system",
-        "description": "Distributed security architecture with RSA digital signatures, AES symmetric encryption and a license server for secure content distribution.",
+        "description": "Client and servers that distribute AES-encrypted content, with RSA digital signatures and a license server.",
         "tags": ["Python", "RSA", "AES"],
         "image": "/img/projects/proj-13.jpg",
         "link": "https://github.com/quique-such/sistema-cifrado-rsa-aes"

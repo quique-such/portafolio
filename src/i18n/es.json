@@ -69,17 +69,17 @@
       {
         "id": 1,
         "name": "Detección de señales de tráfico",
-        "description": "Visión artificial en tiempo real para clasificación de señales en conducción autónoma simulada",
+        "description": "Detección y clasificación de señales de tráfico en imagen y vídeo con un YOLOv8 entrenado",
         "metric": "mAP@0.5 de 0,894 en validación",
-        "learned": ["Entrenar y validar un detector YOLOv8 con un dataset de Kaggle.", "Llevar la detección de la imagen al vídeo y a la webcam con OpenCV."],
+        "learned": ["Entrenar y validar un detector YOLOv8 con un dataset de Kaggle.", "Llevar la detección de la imagen al vídeo con OpenCV."],
         "tags": ["Python", "YOLOv8", "OpenCV"],
         "image": "/img/projects/proj-1.jpg",
         "link": "https://github.com/quique-such/deteccion-senales-trafico-yolov8"
       },
       {
         "id": 3,
-        "name": "Altura de salto",
-        "description": "Aplicación para calcular altura de salto con BBDD de usuarios y rankings comparativos",
+        "name": "Análisis de un salto vertical",
+        "description": "Calcula la altura, la fuerza y la potencia de un salto vertical a partir del acelerómetro de un móvil",
         "tags": ["Python", "Matplotlib", "Pandas"],
         "image": "/img/projects/proj-3.jpg",
         "link": "https://github.com/quique-such/analisis-salto-vertical"
@@ -87,15 +87,15 @@
       {
         "id": 5,
         "name": "EcoClothes, tienda online",
-        "description": "Diseño y despliegue de plataforma e-commerce funcional desde cero",
+        "description": "Tienda de ropa sostenible hecha desde cero con HTML, CSS y JavaScript, con catálogo, carrito y pago",
         "tags": ["HTML5", "CSS", "JavaScript", "Git"],
         "image": "/img/projects/proj-5.jpg",
         "link": "https://github.com/quique-such/ecoclothes-ecommerce"
       },
       {
         "id": 6,
-        "name": "Electrónica embebida",
-        "description": "Diseño de circuitos y programación lógica para dispositivos portátiles inteligentes",
+        "name": "Brújula digital con M5Stack",
+        "description": "Calibración guardada en memoria, filtrado configurable y una esfera que gira sin parpadeos",
         "tags": ["Arduino", "C++", "M5Stack"],
         "image": "/img/projects/proj-6.jpg",
         "link": "https://github.com/quique-such/brujula-m5stack"
@@ -103,7 +103,7 @@
       {
         "id": 7,
         "name": "Juegos controlados por voz",
-        "description": "Minijuegos que se controlan con la voz: responden al tono, el volumen y la frecuencia, con una interfaz accesible",
+        "description": "Minijuegos que se controlan con la voz: responden al tono, el volumen y la frecuencia",
         "tags": ["Python", "Pygame", "Audio DSP"],
         "image": "/img/projects/proj-7.jpg",
         "link": "https://github.com/quique-such/minijuegos-sonoros"
@@ -119,7 +119,7 @@
       {
         "id": 9,
         "name": "Realidad Virtual con Unity",
-        "description": "Prototipos de VR con mecánicas de movimiento e integración de assets 3D",
+        "description": "Experiencia de VR en una mazmorra medieval, con puertas animadas, un mono con keyframes y un personaje con captura de movimiento",
         "tags": ["Unity 3D", "C#"],
         "image": "/img/projects/proj-9.jpg",
         "link": "https://github.com/quique-such/realidad-virtual-unity"
@@ -144,7 +144,7 @@
       {
         "id": 12,
         "name": "App Android: monitor de depósito",
-        "description": "Aplicación Android nativa que monitoriza en tiempo real el estado de un depósito de agua, comunicándose por UDP con un servidor Java. Incluye controles de entrada/salida y visualización de caudales.",
+        "description": "Monitoriza en tiempo real un depósito de agua consultando por UDP cada 250 ms a un servidor de telemetría. Muestra el nivel, la boya y los grifos de entrada y salida.",
         "tags": ["Java", "Android", "UDP"],
         "image": "/img/projects/proj-12.jpg",
         "link": "https://github.com/quique-such/monitor-deposito-android"
@@ -152,7 +152,7 @@
       {
         "id": 13,
         "name": "Sistema cliente-servidor cifrado",
-        "description": "Arquitectura distribuida de seguridad con firma digital RSA, cifrado simétrico AES y un servidor de licencias para la distribución segura de contenidos.",
+        "description": "Cliente y servidores que distribuyen contenidos cifrados con AES, con firma digital RSA y un servidor de licencias.",
         "tags": ["Python", "RSA", "AES"],
         "image": "/img/projects/proj-13.jpg",
         "link": "https://github.com/quique-such/sistema-cifrado-rsa-aes"
