@@ -79,7 +79,7 @@
       {
         "id": 3,
         "name": "Altura de salto",
-        "description": "Aplicación para calcular altura de salto con BBDD de usuarios y rankings comparativos",
+        "description": "Calcula la altura, la fuerza y la potencia de un salto vertical a partir del acelerómetro de un móvil",
         "tags": ["Python", "Matplotlib", "Pandas"],
         "image": "/img/projects/proj-3.jpg",
         "link": "https://github.com/quique-such/analisis-salto-vertical"
@@ -94,8 +94,8 @@
       },
       {
         "id": 6,
-        "name": "Electrónica embebida",
-        "description": "Diseño de circuitos y programación lógica para dispositivos portátiles inteligentes",
+        "name": "Brújula digital con M5Stack",
+        "description": "Brújula para la M5Stack-Fire con calibración guardada en memoria, filtrado configurable y una esfera que gira sin parpadeos",
         "tags": ["Arduino", "C++", "M5Stack"],
         "image": "/img/projects/proj-6.jpg",
         "link": "https://github.com/quique-such/brujula-m5stack"
@@ -144,7 +144,7 @@
       {
         "id": 12,
         "name": "App Android: monitor de depósito",
-        "description": "Aplicación Android nativa que monitoriza en tiempo real el estado de un depósito de agua, comunicándose por UDP con un servidor Java. Incluye controles de entrada/salida y visualización de caudales.",
+        "description": "Aplicación Android nativa que monitoriza en tiempo real el estado de un depósito de agua, consultando por UDP cada 250 ms a un servidor de telemetría. Muestra el nivel, la boya y los grifos de entrada y salida.",
         "tags": ["Java", "Android", "UDP"],
         "image": "/img/projects/proj-12.jpg",
         "link": "https://github.com/quique-such/monitor-deposito-android"

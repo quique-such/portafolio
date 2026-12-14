@@ -79,7 +79,7 @@
       {
         "id": 3,
         "name": "Jump height calculator",
-        "description": "Application to calculate jump height with user database and comparative rankings",
+        "description": "Computes the height, force and power of a vertical jump from a phone's accelerometer",
         "tags": ["Python", "Matplotlib", "Pandas"],
         "image": "/img/projects/proj-3.jpg",
         "link": "https://github.com/quique-such/analisis-salto-vertical"
@@ -94,8 +94,8 @@
       },
       {
         "id": 6,
-        "name": "Embedded electronics",
-        "description": "Circuit design and logic programming for intelligent portable devices",
+        "name": "Digital compass with M5Stack",
+        "description": "Compass for the M5Stack-Fire with calibration stored in memory, adjustable filtering and a flicker-free rotating dial",
         "tags": ["Arduino", "C++", "M5Stack"],
         "image": "/img/projects/proj-6.jpg",
         "link": "https://github.com/quique-such/brujula-m5stack"
@@ -144,7 +144,7 @@
       {
         "id": 12,
         "name": "Android app: water tank monitor",
-        "description": "Native Android app that monitors a water tank in real time, communicating over UDP with a Java server. Includes in/out controls and flow visualization.",
+        "description": "Native Android app that monitors a water tank in real time, polling a telemetry server over UDP every 250 ms. Shows the level, the float and the inlet and outlet valves.",
         "tags": ["Java", "Android", "UDP"],
         "image": "/img/projects/proj-12.jpg",
         "link": "https://github.com/quique-such/monitor-deposito-android"
