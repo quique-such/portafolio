@@ -69,7 +69,7 @@
       {
         "id": 20,
         "name": "Stockdle, adivina la empresa por su gráfico",
-        "description": "Juego diario en la línea de Wordle: cada día hay una empresa cotizada oculta y solo se ve su gráfico de cinco años. Seis intentos, pistas de sector, país, tamaño y dividendo, y un enlace para retar a un amigo.",
+        "description": "Juego diario en la línea de Wordle: cada día hay una empresa cotizada oculta y solo se ve su gráfico de cinco años. Hay seis intentos, y cada uno se compara en sector, país, tamaño y dividendo. Al acabar, un enlace sirve para retar a un amigo.",
         "learned": ["Hacer un reto entre amigos sin servidor, con la partida metida en el propio enlace.", "Actualizar los datos de 128 empresas cada semana con GitHub Actions.", "Guardar cada partida como se jugó, aunque después cambien los datos."],
         "tags": ["JavaScript", "Astro", "GitHub Actions"],
         "image": "/img/projects/proj-20.jpg",
