@@ -67,6 +67,15 @@
         "link": "https://quique-such.github.io/nest-hub/"
       },
       {
+        "id": 20,
+        "name": "Stockdle, guess the company from its chart",
+        "description": "A daily game in the style of Wordle: every day there is a hidden listed company and all you see is its five-year chart. There are six guesses, each compared on sector, country, size and dividend. At the end, a link lets you challenge a friend.",
+        "learned": ["Building a challenge between friends without a server, with the game stored in the link itself.", "Refreshing the data of 128 companies every week with GitHub Actions.", "Saving each game as it was played, even if the data changes later."],
+        "tags": ["JavaScript", "Astro", "GitHub Actions"],
+        "image": "/img/projects/proj-20.jpg",
+        "link": "https://quique-such.github.io/stockdle/"
+      },
+      {
         "id": 1,
         "name": "Traffic sign detection",
         "description": "Traffic sign detection and classification in images and video with a trained YOLOv8",
@@ -176,7 +185,7 @@
       },
       {
         "label": "Development",
-        "items": ["Python", "TypeScript", "JavaScript", "React", "FastAPI", "Next.js", "PHP / WordPress", "SQL", "Java", "C++", "C#", "HTML/CSS"]
+        "items": ["Python", "TypeScript", "JavaScript", "React", "FastAPI", "Next.js", "Astro", "PHP / WordPress", "SQL", "Java", "C++", "C#", "HTML/CSS"]
       },
       {
         "label": "Cloud & tools",
