@@ -185,7 +185,7 @@
       },
       {
         "label": "Development",
-        "items": ["Python", "TypeScript", "JavaScript", "React", "FastAPI", "Next.js", "PHP / WordPress", "SQL", "Java", "C++", "C#", "HTML/CSS"]
+        "items": ["Python", "TypeScript", "JavaScript", "React", "FastAPI", "Next.js", "Astro", "PHP / WordPress", "SQL", "Java", "C++", "C#", "HTML/CSS"]
       },
       {
         "label": "Cloud & tools",
