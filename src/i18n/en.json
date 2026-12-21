@@ -54,7 +54,8 @@
         "learned": ["Deploying open source models (FLUX.2, Faster-Whisper, Kokoro) on serverless GPUs with RunPod.", "Designing asynchronous transcription to handle long podcast episodes.", "Adding new tools to an AI platform already in production."],
         "tags": ["Generative AI", "Python", "FLUX", "Whisper"],
         "image": "/img/projects/proj-18.svg",
-        "link": ""
+        "link": "",
+        "resource": { "label": "Record in RiuNet (UPV), full text restricted", "url": "https://riunet.upv.es/entities/publication/3848ab8e-4e10-4e6d-8437-aa7ccce4fd39" }
       },
       {
         "id": 19,
@@ -123,7 +124,8 @@
         "description": "Cyborg-cowboy character design end to end: visual identity (Design Book), 3D modelling, texturing, rigging and animation of characters and scenes.",
         "tags": ["Blender", "GIMP", "Illustrator"],
         "image": "/img/projects/proj-8.jpg",
-        "link": "https://github.com/quique-such/diseno-3d-cowboys"
+        "link": "https://github.com/quique-such/diseno-3d-cowboys",
+        "resource": { "label": "Watch the animation (1 min, no sound)", "url": "/video/cowboys.mp4" }
       },
       {
         "id": 9,
