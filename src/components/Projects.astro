@@ -2,6 +2,7 @@
 import esData from '../i18n/es.json';
 const projects = esData.projects.items;
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const href = (url: string) => (url.startsWith('http') ? url : `${base}${url}`);
 ---
 
 <section id="projects" style="padding:100px 0;background:#0b0b0b;">
@@ -34,7 +35,7 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
           {project.link && (
             <a
               class="card-link"
-              href={project.link.startsWith('http') ? project.link : `${base}${project.link}`}
+              href={href(project.link)}
               target="_blank"
               rel="noopener noreferrer"
               aria-label={`Ver: ${project.name}`}
@@ -59,6 +60,15 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
           <p class="text-muted" style="font-size:13px;line-height:1.65;flex:1;" data-i18n={`projects.items.${i}.description`}>{project.description}</p>
           {project.metric && (
             <p class="font-mono text-accent" style="font-size:12px;" data-i18n={`projects.items.${i}.metric`}>{project.metric}</p>
+          )}
+          {project.resource && (
+            <a
+              class="project-resource"
+              href={href(project.resource.url)}
+              target="_blank"
+              rel="noopener noreferrer"
+              data-i18n={`projects.items.${i}.resource.label`}
+            >{project.resource.label}</a>
           )}
           {(project.why || project.learned) && (
             <details class="project-more">
@@ -116,7 +126,17 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
     border-radius: 12px;
   }
   .project-card .card-link:focus-visible { outline: 2px solid #22c55e; outline-offset: 2px; }
-  /* Above .card-link so it can be opened without following the link */
+  /* Above .card-link so they can be opened without following the link */
+  .project-resource {
+    position: relative;
+    z-index: 3;
+    align-self: flex-start;
+    font-size: 12px;
+    color: var(--color-text);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+  .project-resource:hover { color: var(--color-accent); }
   .project-more {
     position: relative;
     z-index: 3;
