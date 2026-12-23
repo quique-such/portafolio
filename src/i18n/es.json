@@ -58,6 +58,17 @@
         "resource": { "label": "Ficha en RiuNet (UPV), texto de acceso cerrado", "url": "https://riunet.upv.es/entities/publication/3848ab8e-4e10-4e6d-8437-aa7ccce4fd39" }
       },
       {
+        "id": 21,
+        "name": "Mapacheck, tus países en un globo",
+        "description": "Web para marcar los países en los que has estado y verlos en un globo que gira. Lleva la cuenta por continentes, reproduce los viajes en coche, barco o avión y crea una imagen para compartir. Funciona sin registrarse, y con una cuenta de Google el mapa aparece en cualquier dispositivo.",
+        "why": "Quería ver de un vistazo todos los países en los que he estado, y que cualquiera pudiera hacerse su propio mapa sin crear una cuenta.",
+        "learned": ["Dirigir a un agente de IA (Claude Code) de principio a fin: diseño, plan, pruebas, revisiones y publicación.", "Guardar datos sin pedir ninguno personal, con claves aleatorias y un inicio de sesión de Google que no recibe ni el nombre ni el correo.", "Mantener al día varios dispositivos, aunque alguno se quede sin conexión."],
+        "tags": ["TypeScript", "D3", "Cloudflare Workers"],
+        "image": "/img/projects/proj-21.jpg",
+        "link": "https://mapacheck.quique-such.workers.dev/",
+        "resource": { "label": "Código en GitHub", "url": "https://github.com/quique-such/mapacheck" }
+      },
+      {
         "id": 19,
         "name": "Pantalla para Google Nest Hub",
         "description": "Convierte el Nest Hub en una pantalla propia que se envía desde un Mac: hora, tiempo, calendario del iPhone, aviso de lluvia, próxima alarma y un fondo que sigue el color del cielo.",
