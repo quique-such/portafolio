@@ -58,6 +58,17 @@
         "resource": { "label": "Record in RiuNet (UPV), full text restricted", "url": "https://riunet.upv.es/entities/publication/3848ab8e-4e10-4e6d-8437-aa7ccce4fd39" }
       },
       {
+        "id": 21,
+        "name": "Mapacheck, your countries on a globe",
+        "description": "A website to mark the countries you have been to and see them on a spinning globe. It keeps count by continent, replays your trips by car, boat or plane and creates an image to share. It works without signing up, and with a Google account the map follows you to any device.",
+        "why": "I wanted to see at a glance every country I have been to, and to let anyone make their own map without creating an account.",
+        "learned": ["Directing an AI agent (Claude Code) from start to finish: design, plan, tests, reviews and release.", "Storing data without asking for anything personal, using random keys and a Google sign-in that receives neither name nor email.", "Keeping several devices in sync, even when one of them goes offline."],
+        "tags": ["TypeScript", "D3", "Cloudflare Workers"],
+        "image": "/img/projects/proj-21.jpg",
+        "link": "https://mapacheck.quique-such.workers.dev/",
+        "resource": { "label": "Code on GitHub", "url": "https://github.com/quique-such/mapacheck" }
+      },
+      {
         "id": 19,
         "name": "Custom screen for Google Nest Hub",
         "description": "Turns the Nest Hub into my own screen, cast from a Mac: time, weather, iPhone calendar, rain alerts, next alarm and a background that follows the colour of the sky.",
